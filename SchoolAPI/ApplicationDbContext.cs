@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using SchoolAPI.Data;
 
 namespace SchoolAPI
 {

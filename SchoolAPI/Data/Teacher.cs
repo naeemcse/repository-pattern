@@ -1,4 +1,4 @@
-﻿namespace SchoolAPI
+﻿namespace SchoolAPI.Data
 {
     public class Teacher
     {
