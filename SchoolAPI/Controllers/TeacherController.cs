@@ -9,15 +9,12 @@ namespace SchoolAPI.Controllers
     [Route("api/[controller]")]
     [ApiController]
     public class TeacherController : ControllerBase
-    {
-        private readonly ApplicationDbContext _context;
-        public IRepository<Teacher> TeacherRepository { get; }
+    {      
+        private ITeacherRepository TeacherRepository { get; }
 
-        public TeacherController(ApplicationDbContext dbContext)
-        {
-            _context = dbContext;
-            TeacherRepository = new Repository<Teacher>(dbContext);
-            
+        public TeacherController(ITeacherRepository teacherRepository)
+        {         
+            TeacherRepository = teacherRepository; 
         }
 
         // GET: api/<TeacherController>
